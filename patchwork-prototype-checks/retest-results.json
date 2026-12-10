@@ -1,0 +1,847 @@
+{
+  "interactionChecks": [
+    {
+      "name": "Second finding receives its own triage decision",
+      "pass": true
+    },
+    {
+      "name": "Triage persists after refresh",
+      "pass": true
+    },
+    {
+      "name": "First finding remains Confirmed",
+      "pass": true
+    },
+    {
+      "name": "Revision shows immediately",
+      "pass": true
+    },
+    {
+      "name": "Revision persists after refresh",
+      "pass": true
+    },
+    {
+      "name": "Saved test draft appears in library",
+      "pass": true
+    },
+    {
+      "name": "Saved test values reopen",
+      "pass": true
+    },
+    {
+      "name": "Editing draft does not duplicate it",
+      "pass": true
+    },
+    {
+      "name": "Created schedule appears",
+      "pass": true
+    },
+    {
+      "name": "Schedule pause persists",
+      "pass": true
+    },
+    {
+      "name": "Saving a mission draft does not start it",
+      "pass": true
+    },
+    {
+      "name": "Mission draft restores full brief",
+      "pass": true
+    },
+    {
+      "name": "Cancelled status appears in mission list",
+      "pass": true
+    },
+    {
+      "name": "Cancellation persists after refresh",
+      "pass": true
+    },
+    {
+      "name": "Cancelled mission cannot resume",
+      "pass": true
+    },
+    {
+      "name": "Historical missions cannot control current run",
+      "pass": true
+    },
+    {
+      "name": "Environment preview validates the entered URL",
+      "pass": true
+    },
+    {
+      "name": "Requirement clarification remains visible",
+      "pass": true
+    },
+    {
+      "name": "Skip link focuses main without breaking routing",
+      "pass": true
+    },
+    {
+      "name": "Office pause updates control",
+      "pass": true
+    },
+    {
+      "name": "Bug simulation updates agent phase",
+      "pass": true
+    },
+    {
+      "name": "Selecting Orbit updates inspector",
+      "pass": true
+    },
+    {
+      "name": "Office pause survives refresh",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation opens",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation opens destination",
+      "pass": true
+    },
+    {
+      "name": "Protected edit creates a separately labelled draft",
+      "pass": true
+    },
+    {
+      "name": "Protected expectation remains unchanged",
+      "pass": true
+    },
+    {
+      "name": "Search filters the library",
+      "pass": true
+    },
+    {
+      "name": "Unchecked policy preference persists",
+      "pass": true
+    },
+    {
+      "name": "Motion preference is saved",
+      "pass": true
+    }
+  ],
+  "responsiveChecks": [
+    {
+      "width": 1440,
+      "page": "Product landing→",
+      "heading": "Every agent.Every task.In plain sight.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Sign in→",
+      "heading": "Welcome to Patchwork.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Invitation→",
+      "heading": "You have a place on the team.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Onboarding→",
+      "heading": "Let’s make room for your team.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Projects→",
+      "heading": "A home for every project.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Create project→",
+      "heading": "Set up your project.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Pixel office→",
+      "heading": "Mission cancelled.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "New mission→",
+      "heading": "What should the team work on?",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Mission history→",
+      "heading": "Every mission, accounted for.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Mission detail→",
+      "heading": "QA saved mission",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Blocked mission→",
+      "heading": "Checkout before release",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Schedules→",
+      "heading": "Keep important journeys checked.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Orbit inspector→",
+      "heading": "Orbit / Team manager",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Scout inspector→",
+      "heading": "Scout / Test specialist",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Requirements→",
+      "heading": "Start with what “correct” means.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Test library→",
+      "heading": "Behaviour worth protecting.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Add test→",
+      "heading": "Add a test",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Test detail→",
+      "heading": "Order total never becomes negative",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Run & evidence→",
+      "heading": "Coupon boundary check",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Findings→",
+      "heading": "Findings with a paper trail.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Finding detail→",
+      "heading": "Coupon discount creates a negative total",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Candidate fixes→",
+      "heading": "Changes that earn their way in.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Fix review→",
+      "heading": "Clamp discount to subtotal.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Review inbox→",
+      "heading": "A human decision, when it matters.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Reports→",
+      "heading": "The outcome, with context.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Mission report→",
+      "heading": "Checkout mission report",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Historical report→",
+      "heading": "Sign-in mission report",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Shared report preview→",
+      "heading": "Checkout regression / shared report",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Integrations→",
+      "heading": "Connect only what you need.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Team→",
+      "heading": "One workspace. Clear responsibilities.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Account→",
+      "heading": "Your workspace profile.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Help→",
+      "heading": "A guide to the workspace.",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "General→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Environments→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Repository→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Policies→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Models→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Runners→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Usage→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "page": "Audit history→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Product landing→",
+      "heading": "Every agent.Every task.In plain sight.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Sign in→",
+      "heading": "Welcome to Patchwork.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Invitation→",
+      "heading": "You have a place on the team.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Onboarding→",
+      "heading": "Let’s make room for your team.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Projects→",
+      "heading": "A home for every project.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Create project→",
+      "heading": "Set up your project.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Pixel office→",
+      "heading": "Mission cancelled.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "New mission→",
+      "heading": "What should the team work on?",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Mission history→",
+      "heading": "Every mission, accounted for.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Mission detail→",
+      "heading": "QA saved mission",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Blocked mission→",
+      "heading": "Checkout before release",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Schedules→",
+      "heading": "Keep important journeys checked.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Orbit inspector→",
+      "heading": "Orbit / Team manager",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Scout inspector→",
+      "heading": "Scout / Test specialist",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Requirements→",
+      "heading": "Start with what “correct” means.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Test library→",
+      "heading": "Behaviour worth protecting.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Add test→",
+      "heading": "Add a test",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Test detail→",
+      "heading": "Order total never becomes negative",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Run & evidence→",
+      "heading": "Coupon boundary check",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Findings→",
+      "heading": "Findings with a paper trail.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Finding detail→",
+      "heading": "Coupon discount creates a negative total",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Candidate fixes→",
+      "heading": "Changes that earn their way in.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Fix review→",
+      "heading": "Clamp discount to subtotal.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Review inbox→",
+      "heading": "A human decision, when it matters.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Reports→",
+      "heading": "The outcome, with context.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Mission report→",
+      "heading": "Checkout mission report",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Historical report→",
+      "heading": "Sign-in mission report",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Shared report preview→",
+      "heading": "Checkout regression / shared report",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Integrations→",
+      "heading": "Connect only what you need.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Team→",
+      "heading": "One workspace. Clear responsibilities.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Account→",
+      "heading": "Your workspace profile.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Help→",
+      "heading": "A guide to the workspace.",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "General→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Environments→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Repository→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Policies→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Models→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Runners→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Usage→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "page": "Audit history→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Product landing→",
+      "heading": "Every agent.Every task.In plain sight.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Sign in→",
+      "heading": "Welcome to Patchwork.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Invitation→",
+      "heading": "You have a place on the team.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Onboarding→",
+      "heading": "Let’s make room for your team.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Projects→",
+      "heading": "A home for every project.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Create project→",
+      "heading": "Set up your project.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Pixel office→",
+      "heading": "Mission cancelled.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "New mission→",
+      "heading": "What should the team work on?",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Mission history→",
+      "heading": "Every mission, accounted for.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Mission detail→",
+      "heading": "QA saved mission",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Blocked mission→",
+      "heading": "Checkout before release",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Schedules→",
+      "heading": "Keep important journeys checked.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Orbit inspector→",
+      "heading": "Orbit / Team manager",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Scout inspector→",
+      "heading": "Scout / Test specialist",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Requirements→",
+      "heading": "Start with what “correct” means.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Test library→",
+      "heading": "Behaviour worth protecting.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Add test→",
+      "heading": "Add a test",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Test detail→",
+      "heading": "Order total never becomes negative",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Run & evidence→",
+      "heading": "Coupon boundary check",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Findings→",
+      "heading": "Findings with a paper trail.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Finding detail→",
+      "heading": "Coupon discount creates a negative total",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Candidate fixes→",
+      "heading": "Changes that earn their way in.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Fix review→",
+      "heading": "Clamp discount to subtotal.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Review inbox→",
+      "heading": "A human decision, when it matters.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Reports→",
+      "heading": "The outcome, with context.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Mission report→",
+      "heading": "Checkout mission report",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Historical report→",
+      "heading": "Sign-in mission report",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Shared report preview→",
+      "heading": "Checkout regression / shared report",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Integrations→",
+      "heading": "Connect only what you need.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Team→",
+      "heading": "One workspace. Clear responsibilities.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Account→",
+      "heading": "Your workspace profile.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Help→",
+      "heading": "A guide to the workspace.",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "General→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Environments→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Repository→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Policies→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Models→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Runners→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Usage→",
+      "heading": "Project settings",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "page": "Audit history→",
+      "heading": "Project settings",
+      "overflow": false
+    }
+  ],
+  "consoleNote": "MutationObserver error seen on office iframe even with no MutationObserver in shipped source; origin unresolved."
+}

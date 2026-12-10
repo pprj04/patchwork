@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-02",
+  "checks": [
+    "Automatic demo reaches independent verification",
+    "Pause state is accessible",
+    "Paused 3D scene stays still",
+    "Camera rotation works while motion is paused",
+    "Agent selection updates brief",
+    "Finding step shows failed checkout",
+    "Evidence opens",
+    "Evidence closes with Escape",
+    "Focus returns to evidence trigger",
+    "Verification shows corrected sample total",
+    "Mobile navigation opens",
+    "Mobile navigation closes after selection",
+    "Reduced-motion preference is honoured",
+    "Reduced-motion demo completes using manual controls",
+    "Agent brief stays consistent after completed demo",
+    "Verified receipt caps applied discount",
+    "Existing landing route opens new page",
+    "Landing CTA opens existing office"
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "noOverflow": true,
+      "heading": {
+        "x": 18,
+        "y": 166,
+        "width": 284,
+        "height": 139.3125
+      }
+    },
+    {
+      "width": 390,
+      "noOverflow": true,
+      "heading": {
+        "x": 24,
+        "y": 166,
+        "width": 342,
+        "height": 154.125
+      }
+    },
+    {
+      "width": 768,
+      "noOverflow": true,
+      "heading": {
+        "x": 30,
+        "y": 193,
+        "width": 311.515625,
+        "height": 249.5625
+      }
+    },
+    {
+      "width": 1024,
+      "noOverflow": true,
+      "heading": {
+        "x": 30,
+        "y": 237.078125,
+        "width": 424.15625,
+        "height": 187.171875
+      }
+    },
+    {
+      "width": 1440,
+      "noOverflow": true,
+      "heading": {
+        "x": 128,
+        "y": 220.09375,
+        "width": 532.796875,
+        "height": 243.328125
+      }
+    }
+  ],
+  "errors": []
+}

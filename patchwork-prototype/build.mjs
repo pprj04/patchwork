@@ -1,0 +1,2 @@
+import { build } from 'esbuild';
+await build({ entryPoints: ['./src/landing.jsx'], bundle: true, splitting: true, format: 'esm', outdir: 'dist/landing-assets', external: ['*.woff2', '*.ttf'], minify: true, sourcemap: true, jsx: 'automatic', target: ['es2022'], metafile: true }).then(r => console.log('Built landing page:', Object.keys(r.metafile.outputs).filter(p => !p.endsWith('.map')).join(', ')));

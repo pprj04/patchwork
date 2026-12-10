@@ -1,0 +1,44 @@
+const {chromium}=require('playwright');
+const path = require('node:path');
+(async()=>{
+ const browser=await chromium.launch({headless:true});
+ const page=await browser.newPage({viewport:{width:1060,height:1000},colorScheme:'dark'});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.clock.install();
+ await page.goto(require('node:url').pathToFileURL(path.join(__dirname, 'pixel-agent-preview-check.html')).href);
+ const f=page.frameLocator('iframe');
+ await f.locator('.pw-agent').first().waitFor();
+ if(await f.locator('.pw-agent').count()!==5)throw Error('Expected five agents');
+ if(await f.locator('#pw-selected-name').innerText()!=='Orbit')throw Error('Manager not selected');
+ await f.getByRole('button',{name:'Pause motion'}).click();
+ await f.getByRole('button',{name:/Patch, Builder/}).click();
+ if(await f.locator('#pw-selected-name').innerText()!=='Patch')throw Error('Selection failed');
+ await f.getByRole('button',{name:/Simulate a bug/}).click();
+ await f.getByRole('button',{name:'Pause motion'}).click();
+ console.log('After bug',await f.locator('#pw-phase').innerText(),errors);
+ if(await f.locator('#pw-selected-name').innerText()!=='Scout')throw Error('Scenario selection failed');
+ await f.getByRole('button',{name:/Orbit, Team manager/}).click();
+ if(!(await f.locator('#pw-selected-task').innerText()).includes('Patch'))throw Error('Manager did not delegate');
+ await page.screenshot({path:path.join(__dirname, 'patchwork-prototype-checks', 'pixel-office-desktop.png'),fullPage:true});
+ for(const width of [1024,736,360,320]){
+  await page.setViewportSize({width:width+32,height:1300});
+  const overflow=await f.locator('#pixel-agent-office').evaluate(el=>({w:el.clientWidth,sw:el.scrollWidth,doc:document.documentElement.scrollWidth,view:innerWidth}));
+  console.log(width,JSON.stringify(overflow));
+  if(overflow.doc>overflow.view+1)throw Error('Overflow at '+width);
+ }
+ await f.locator('#pw-mission-input').fill('Check checkout discounts.');
+ await f.getByRole('button',{name:'Assign mission'}).click();
+ if(await f.locator('#pw-selected-name').innerText()!=='Orbit')throw Error('Mission owner not selected');
+ console.log('Mission events',await f.locator('#pw-events').innerText(), 'input',await f.locator('#pw-mission-input').inputValue(),errors);
+ if(!(await f.locator('#pw-events').innerText()).includes('Check checkout discounts.'))throw Error('Mission brief missing');
+ await page.clock.runFor(47000);
+ if(!(await f.locator('#pw-board-progress').innerText()).includes('4 / 4'))throw Error('Mission did not complete');
+ if((await f.locator('.pw-assignment[data-status="Done"]').count())!==4)throw Error('Tasks incomplete');
+ await f.getByRole('button',{name:'Assign mission'}).click();
+ await f.getByRole('button',{name:'Pause motion'}).click();
+ await page.emulateMedia({colorScheme:'light'});
+ await page.screenshot({path:path.join(__dirname, 'patchwork-prototype-checks', 'pixel-office-mobile.png'),fullPage:true});
+ if(errors.length)throw Error(errors.join('\n'));
+ console.log('PASS: five agents, manager delegation, mission submission, full lifecycle, task completion, responsive widths, no runtime errors');
+ await browser.close();
+})();
